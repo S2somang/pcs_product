@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PCS 설비 도감</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header><small>FIELD REFERENCE · PCS</small>
+        <h1>PCS 설비 도감</h1>
+        <p>업체 · 모델 · 작동 방식으로 찾아보기</p><input id="q" placeholder="업체명, 모델명, 플라즈마 등 검색" aria-label="검색">
+        <nav id="tabs"></nav><select id="mode" aria-label="작동 방식"></select>
+    </header>
+    <main>
+        <details>
+            <summary>설비 종류 및 안전 참고사항</summary>
+            <div id="intro"></div>
+        </details>
+        <p id="count"></p>
+        <section id="cards"></section>
+    </main>
+    <footer>공개 제품군 참고 자료 · 현장 명판 및 승인된 작업절차 우선</footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
